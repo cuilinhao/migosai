@@ -6,6 +6,8 @@ import type { Messages, Translator } from "../translator";
 // These keys are merged with the lowest priority, so they can never change an existing translation.
 type Row = readonly [string, string, string, string, string, string];
 const rows: readonly Row[] = [
+  ["Huss Huss Huss AI Video Generator", "Huss Huss Huss AI 影片產生器", "Huss Huss Huss AI 동영상 생성기", "Huss Huss Huss AI動画ジェネレーター", "Générateur vidéo IA Huss Huss Huss", "Generador de vídeos IA Huss Huss Huss"],
+  ["Your portrait. A sunset car scene. Three emphatic beats.", "你的肖像、夕陽車景、三個俐落節拍。", "내 사진, 노을빛 차 안, 힘 있는 세 박자.", "あなたの写真、夕日の車内、3つの強いビート。", "Votre portrait, une voiture au couchant, trois accents marqués.", "Tu retrato, un coche al atardecer y tres golpes de ritmo."],
   ["Goodbye 2026 Welcome 2027", "告別 2026，迎接 2027", "2026년을 보내고 2027년을 맞이하세요", "さよなら2026、ようこそ2027", "Au revoir 2026, bienvenue 2027", "Adiós 2026, bienvenido 2027"],
   ["Welcome 2027", "迎接 2027", "2027년을 맞이하세요", "ようこそ2027", "Bienvenue 2027", "Bienvenido 2027"],
   ["Climb above the clouds and welcome 2027.", "登上雲海之巔，迎接 2027。", "구름 위 정상에서 2027년을 맞이하세요.", "雲海の頂に登って2027年を迎えよう。", "Grimpez au-dessus des nuages pour accueillir 2027.", "Sube sobre las nubes y da la bienvenida a 2027."],

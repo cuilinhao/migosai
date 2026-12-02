@@ -1,4 +1,5 @@
 import type { TrendEffectId, TrendVariantId } from './trend-video';
+import type { HussResolution } from './huss-huss-huss';
 export type AspectRatio = "9:16" | "16:9" | "4:3" | "3:4" | "1:1";
 export type VideoDuration = number;
 export type VideoResolution = "720p" | "480p" | "1080p";
@@ -16,7 +17,8 @@ export type UploadedPhoto = { key: string };
 export type GenerationStatus = "queued" | "reviewing" | "processing" | "completed" | "failed" | "cancelled";
 export type GenerationResponse = {
   id: string; status: GenerationStatus; progress: number;
-  template?: "ozil-goal" | "flyingcar" | "window-peeper" | "gangnam-style";
+  template?: "ozil-goal" | "flyingcar" | "window-peeper" | "gangnam-style" | "huss-huss-huss";
+  hussResolution?: HussResolution;
   trendEffect?: TrendEffectId; trendVariant?: TrendVariantId;
   videoUrl?: string; audioUrls?: string[]; imageUrls?: string[]; error?: string;
   statusMessage?: string;

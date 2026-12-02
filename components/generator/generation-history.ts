@@ -1,7 +1,7 @@
 import type { GenerationResponse } from '@/lib/contracts';
 import type { TrendEffectId } from '@/lib/trend-video';
 
-export type VideoTemplate = 'ozil-goal' | 'flyingcar' | 'window-peeper' | 'gangnam-style';
+export type VideoTemplate = 'ozil-goal' | 'flyingcar' | 'window-peeper' | 'gangnam-style' | 'huss-huss-huss';
 export type VideoHistoryItem = GenerationResponse & { kind: string; template?: VideoTemplate };
 
 export function getResumableVideo(generations: readonly VideoHistoryItem[], template?: VideoTemplate, trendEffect?: TrendEffectId): GenerationResponse | null {

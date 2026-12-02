@@ -65,6 +65,8 @@ export const discoveryPages: readonly DiscoveryPage[] = [
     poster: '/trend-video/goodbye-2026-welcome-2027.webp', publishedAt: '2026-11-06', priority: 98, footer: 'generators' },
   { path: '/stones-to-castle-ai', title: 'Stones to Castle AI', blurb: 'Watch a pile of stones become a castle.', kind: 'generator',
     poster: '/trend-video/stones-to-castle-ai.webp', publishedAt: '2026-11-06', priority: 97, footer: 'generators' },
+  { path: '/huss-huss-huss-ai', title: 'Huss Huss Huss AI Video Generator', blurb: 'Your portrait. A sunset car scene. Three emphatic beats.', kind: 'generator',
+    poster: '/templates/huss-huss-huss/poster.jpg', video: '/templates/huss-huss-huss/preview.mp4', publishedAt: '2026-12-02', priority: 96, footer: 'generators' },
   { path: '/black-friday', title: 'Black Friday 2026', blurb: 'Bonus credits on one-time credit packs', kind: 'offer',
     poster: '/posters/home-discovery/black-friday.webp', video: '/videos/lobbyduo/wan-3-corgi-cat.mp4',
     campaign: blackFridayDiscoveryCampaign, priority: 100, footer: 'offers' },

@@ -21,6 +21,7 @@ const routes = {
   "/gangnam-style-ai-video-generator": () => import("@/app/gangnam-style-ai-video-generator/page"),
   "/goodbye-2026-welcome-2027": () => import("@/app/goodbye-2026-welcome-2027/page"),
   "/stones-to-castle-ai": () => import("@/app/stones-to-castle-ai/page"),
+  "/huss-huss-huss-ai": () => import("@/app/huss-huss-huss-ai/page"),
   "/gangnam-style-ai-video-generator/blog": () => import("@/app/gangnam-style-ai-video-generator/blog/page"),
   "/window-peeper-ai-video-generator": () => import("@/app/window-peeper-ai-video-generator/page"),
   "/flying-car-ai-video-generator/how-to-make-a-tesla-roadster-flying-car-video": () => import("@/app/flying-car-ai-video-generator/how-to-make-a-tesla-roadster-flying-car-video/page"),

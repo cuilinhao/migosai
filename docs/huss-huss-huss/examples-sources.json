@@ -1,0 +1,219 @@
+{
+  "checkedAt": "2026-12-02",
+  "scope": "Five externally sourced trend/reference examples; not MigosAI generation claims.",
+  "examples": [
+    {
+      "id": "car-portrait",
+      "kind": "trend",
+      "author": "@jaquelinearagonn",
+      "source": "https://makememe.video/huss-huss-huss-ai",
+      "description": "Sunset car-seat lip sync; long dark-haired woman, hand gestures close to camera.",
+      "video": {
+        "sourceUrl": "https://makememe.video/examples/huss-huss-huss-ai/huss-huss-huss-ai-in-the-car.mp4",
+        "bytes": 1970750,
+        "sha256": "ef7254587df7dc1a90ebc58312255dd8a9d3bcff961822ebdc714a0aa1e43285",
+        "path": "public/templates/huss-huss-huss/examples/car-portrait.mp4"
+      },
+      "poster": {
+        "sourceUrl": "https://makememe.video/examples/huss-huss-huss-ai/huss-huss-huss-ai-in-the-car.jpg",
+        "bytes": 28500,
+        "sha256": "2351eb8983560bf9939d5e48609784437c7bb9471494522eec5854f69ba67b04",
+        "path": "public/templates/huss-huss-huss/examples/car-portrait.jpg"
+      },
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "15.000000"
+        }
+      },
+      "checkedAt": "2026-12-02",
+      "visualVerified": true
+    },
+    {
+      "id": "gym-dumbbells",
+      "kind": "trend",
+      "author": "@wiilliamli",
+      "source": "https://makememe.video/huss-huss-huss-ai",
+      "description": "Male gym performer curls a dumbbell, turns to the side, and lip-syncs with exaggerated expressions.",
+      "video": {
+        "sourceUrl": "https://makememe.video/examples/huss-huss-huss-ai/huss-huss-huss-ai-at-the-gym.mp4",
+        "bytes": 2656787,
+        "sha256": "391c4897f2817d97a4793ec1c5cb9959d96cb8adde9ca9ca02421cf0ef9f4992",
+        "path": "public/templates/huss-huss-huss/examples/gym-dumbbells.mp4"
+      },
+      "poster": {
+        "sourceUrl": "https://makememe.video/examples/huss-huss-huss-ai/huss-huss-huss-ai-at-the-gym.jpg",
+        "bytes": 42512,
+        "sha256": "1a8bc20baf6964f6c40d2bcf1e5a220d5a3a4adf6b07eedb3d2b1a776c765560",
+        "path": "public/templates/huss-huss-huss/examples/gym-dumbbells.jpg"
+      },
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 540,
+            "height": 960,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "15.600000"
+        }
+      },
+      "checkedAt": "2026-12-02",
+      "visualVerified": true
+    },
+    {
+      "id": "gym-ai-remix",
+      "kind": "remix",
+      "author": "HussHussHuss.app",
+      "source": "https://husshusshuss.app/",
+      "description": "Long-haired woman in a dark T-shirt performs the gym curl routine; displayed by the source site as a character replacement example.",
+      "video": {
+        "sourceUrl": "https://husshusshuss.app/static/huss/example-02-v1.mp4",
+        "bytes": 7374013,
+        "sha256": "992ea3fa2f81d1497fb1e092f2125c8b8e74030876dbdadfd1cabb8e2a6e759f",
+        "path": "public/templates/huss-huss-huss/examples/gym-ai-remix.mp4"
+      },
+      "poster": {
+        "sourceUrl": "https://husshusshuss.app/static/huss/example-02-poster-v1.webp",
+        "bytes": 24820,
+        "sha256": "e754c41d65be894424e482e3ba7988bf1dec84a338a8154939f6929cba05c115",
+        "path": "public/templates/huss-huss-huss/examples/gym-ai-remix.webp"
+      },
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "15.000000"
+        }
+      },
+      "checkedAt": "2026-12-02",
+      "visualVerified": true,
+      "sourceClaim": "Shown separately from the male SOURCE REFERENCE in the video examples section: same gym routine with different characters. The production process was not independently verified."
+    },
+    {
+      "id": "cosplay-dance",
+      "kind": "trend",
+      "author": "@upminaa.cos",
+      "source": "https://viralremix.org/huss-huss-huss-dance",
+      "description": "Female performer in a black outfit and short two-tone wig dances indoors beside a display cabinet.",
+      "video": {
+        "sourceUrl": "https://cdn.viralremix.org/videos/trends/huss-huss-huss-dance/huss-huss-huss-dance-cosplay-solo.mp4?v=24",
+        "bytes": 2105984,
+        "sha256": "3c46b779fd6d5784deae179866e90aebaba55416202cc99aaf092555e7e5b208",
+        "path": "public/templates/huss-huss-huss/examples/cosplay-dance.mp4"
+      },
+      "poster": {
+        "sourceUrl": "https://cdn.viralremix.org/videos/trends/huss-huss-huss-dance/huss-huss-huss-dance-cosplay-solo.webp?v=24",
+        "bytes": 33430,
+        "sha256": "6af05cffe757595f91f59e951b0b071087e17689118163e662339c638ab0bbf9",
+        "path": "public/templates/huss-huss-huss/examples/cosplay-dance.webp"
+      },
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 576,
+            "height": 1024,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "17.400000"
+        }
+      },
+      "checkedAt": "2026-12-02",
+      "visualVerified": true,
+      "originalPost": "https://www.tiktok.com/@upminaa.cos/video/7710344213455539489"
+    },
+    {
+      "id": "station-dance",
+      "kind": "trend",
+      "author": "@jaquelinearagonn",
+      "source": "https://viralremix.org/huss-huss-huss-dance",
+      "description": "Woman in a light sweater, dark shorts and colorful shoes dances on a station platform; train passes behind.",
+      "video": {
+        "sourceUrl": "https://cdn.viralremix.org/videos/trends/huss-huss-huss-dance/huss-huss-huss-dance-platform-solo.mp4?v=24",
+        "bytes": 2784976,
+        "sha256": "d0519f13b88239443adebfd4a6ff2e6e4b1ac6f40e79b9dd1ccd0f73da7cd192",
+        "path": "public/templates/huss-huss-huss/examples/station-dance.mp4"
+      },
+      "poster": {
+        "sourceUrl": "https://cdn.viralremix.org/videos/trends/huss-huss-huss-dance/huss-huss-huss-dance-platform-solo.webp?v=24",
+        "bytes": 73122,
+        "sha256": "80e11dde4e0b65a557dc66a46232c558a57b56db5bcee1f8178ee2f07fa12f76",
+        "path": "public/templates/huss-huss-huss/examples/station-dance.webp"
+      },
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 576,
+            "height": 1024,
+            "r_frame_rate": "30/1"
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio",
+            "r_frame_rate": "0/0"
+          }
+        ],
+        "format": {
+          "duration": "17.579002"
+        }
+      },
+      "checkedAt": "2026-12-02",
+      "visualVerified": true,
+      "originalPost": "https://www.tiktok.com/@jaquelinearagonn/video/7710051745807748383"
+    }
+  ]
+}

@@ -21,7 +21,7 @@ describe("generator navigation", () => {
     expect(html.indexOf('href="/stones-to-castle-ai"')).toBeLessThan(html.indexOf('href="/gangnam-style-ai-video-generator"'));
     // The first slide is the one visible before the rotation starts.
     expect(html).toMatch(/generator-menu-slide is-shown"><svg[^]*?<span>Goodbye 2026 Welcome 2027<\/span><b class="generator-new-badge">NEW<\/b>/);
-    expect(html).toContain('<span class="sr-only">Goodbye 2026 Welcome 2027 / Stones to Castle AI / Gangnam Style AI Video Generator / Window Peeper AI Generator / Flying Car AI Generator / Ozil Goal Generator / AI Rap Song Generator</span>');
+    expect(html).toContain('<span class="sr-only">Goodbye 2026 Welcome 2027 / Stones to Castle AI / Huss Huss Huss AI Video Generator / Gangnam Style AI Video Generator / Window Peeper AI Generator / Flying Car AI Generator / Ozil Goal Generator / AI Rap Song Generator</span>');
   });
 
   it("names the current generator on its own pages", () => {

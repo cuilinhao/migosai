@@ -3,6 +3,7 @@ import { ApiError } from './errors';
 import type { FalQueueHandle, FalVideoResult } from './fal';
 import { ProviderError } from './provider';
 import { validMediaUrl } from './security';
+import { HUSS_SOUNDTRACK_PATH } from '../huss-huss-huss';
 
 const QUEUE_ORIGIN = 'https://queue.fal.run';
 const APP = 'fal-ai/ffmpeg-api';
@@ -88,6 +89,9 @@ export function createFalWindowPeeperAudio(env: Env, videoUrl: string): Promise<
 }
 export function createFalGangnamStyleAudio(env: Env, videoUrl: string): Promise<string> {
   return createFalSoundtrack(env, videoUrl, env.KIE_MEDIA_HOSTS ?? '', '/gangnam-style/soundtrack.m4a');
+}
+export function createFalHussAudio(env: Env, videoUrl: string, soundtrackPath = HUSS_SOUNDTRACK_PATH): Promise<string> {
+  return createFalSoundtrack(env, videoUrl, env.KIE_MEDIA_HOSTS ?? '', soundtrackPath);
 }
 
 export async function getFalWindowPeeperAudio(env: Env, serialized: string): Promise<FalVideoResult> {

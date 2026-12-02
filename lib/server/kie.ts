@@ -1,6 +1,7 @@
 import type { CreateImageRequest, CreateVideoRequest, VideoModel } from '../contracts';
 import { GANGNAM_STYLE_REFERENCE_PATH, type GangnamStylePayload } from '../gangnam-style';
 import type { FlyingCarPayload } from '../flyingcar';
+import type { HussPayload } from '../huss-huss-huss';
 import { videoPrompt } from '../prompts/video';
 import { ozilGoalPrompt } from '../prompts/ozil-goal';
 import { KIE_OZIL_GOAL_CONFIG as OZIL_GOAL_CONFIG } from '../ozil-goal';
@@ -189,6 +190,21 @@ export async function createKieGangnamStyleVideo(env: Env, payload: GangnamStyle
       ...(editing ? { reference_video_urls: [`${appOrigin(env)}${GANGNAM_STYLE_REFERENCE_PATH}`] } : {}),
       duration: editing ? -1 : payload.duration, resolution: payload.resolution,
       aspect_ratio: editing || payload.aspect === 'auto' ? 'adaptive' : payload.aspect,
+      generate_audio: false, output_format: 'mp4', nsfw_checker: true,
+    },
+  });
+  if (!validTaskId(data.taskId)) invalidResponse();
+  return data.taskId;
+}
+
+/** 固定竖屏参考决定时长与画幅，照片仅替换前景乘客身份。 */
+export async function createKieHussVideo(env: Env, payload: HussPayload, imageUrl: string): Promise<string> {
+  const data = await request(env, '/createTask', {
+    model: MODELS[payload.model],
+    input: {
+      prompt: payload.prompt, reference_image_urls: [imageUrl],
+      reference_video_urls: [`${appOrigin(env)}${payload.referencePath}`],
+      omni_reference_task_type: 'edit', duration: -1, aspect_ratio: 'adaptive', resolution: payload.resolution,
       generate_audio: false, output_format: 'mp4', nsfw_checker: true,
     },
   });
