@@ -4,7 +4,7 @@ LobbyDuo 是运行于 [migosai.design](https://migosai.design) 的双图视频�
 
 ## 当前功能
 
-- Huss Huss Huss 内页 `/huss-huss-huss-ai`：六语言、单张照片、15 秒竖屏模板、480p / 720p / 1080p，复用账户、共享积分和固定参考音轨流程；参考样片标明 AI Viral Video 来源，另有五条注明来源的趋势案例。已完成一次真实 720p 生成与本地合音，实际成片 14.71 秒、供应商消耗 1,102 Kie 积分（约 $5.51）；尚未部署。实现、效果差异及验收边界见 [Huss Huss Huss 记录](docs/huss-huss-huss/IMPLEMENTATION.md)。
+- Huss Huss Huss 内页 `/huss-huss-huss-ai`：六语言、单张照片、15 秒竖屏模板、480p / 720p / 1080p，复用账户、共享积分和固定参考音轨流程；参考样片标明 AI Viral Video 来源，另有五条注明来源的趋势案例。已完成一次真实 720p 生成与本地合音，实际成片 14.71 秒、供应商消耗 1,102 Kie 积分（约 $5.51）。2026-12-02 已推送 GitHub 并上线，Google sitemap 提交和读取成功，共发现 777 个网址。实现及效果边界见 [Huss Huss Huss 记录](docs/huss-huss-huss/IMPLEMENTATION.md)，版本与验收见 [上线记录](docs/huss-huss-huss/RELEASE.md)。
 
 - Gangnam Style 新内页 `/gangnam-style-ai-video-generator`：原站全部首页展示区块与3条视频，保持当前暗紫主题；支持朋友/自拍/宠物三模式，15秒静音、7画幅、480p/720p，沿用本站账户和共享积分，加入首页、工具、导航与sitemap。实现与验收见 [Gangnam Style 记录](docs/gangnam-style/NOTES.md)。
 
